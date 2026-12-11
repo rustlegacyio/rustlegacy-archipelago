@@ -1,0 +1,1045 @@
+{
+ "next": 7600111,
+ "recipes": [
+  {
+   "id": 7600001,
+   "title": "556 Ammo",
+   "pool": "learned",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 2,
+    "Gunpowder": 5
+   }
+  },
+  {
+   "id": 7600002,
+   "title": "9mm Ammo",
+   "pool": "removed",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 1,
+    "Gunpowder": 3
+   }
+  },
+  {
+   "id": 7600003,
+   "title": "9mm Pistol",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Low Quality Metal": 10
+   }
+  },
+  {
+   "id": 7600004,
+   "title": "Armor Part 1",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 10
+   }
+  },
+  {
+   "id": 7600005,
+   "title": "Armor Part 2",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 20
+   }
+  },
+  {
+   "id": 7600006,
+   "title": "Armor Part 3",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 40
+   }
+  },
+  {
+   "id": 7600007,
+   "title": "Armor Part 4",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 80
+   }
+  },
+  {
+   "id": 7600008,
+   "title": "Armor Part 5",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 160
+   }
+  },
+  {
+   "id": 7600009,
+   "title": "Armor Part 6",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 360
+   }
+  },
+  {
+   "id": 7600010,
+   "title": "Armor Part 7",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 640
+   }
+  },
+  {
+   "id": 7600011,
+   "title": "Arrow",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Stones": 1,
+    "Wood": 4
+   }
+  },
+  {
+   "id": 7600012,
+   "title": "Bandage",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Cloth": 2
+   }
+  },
+  {
+   "id": 7600013,
+   "title": "Bed",
+   "pool": "removed",
+   "workbench": false,
+   "ingredients": {
+    "Cloth": 40,
+    "Metal Fragments": 100
+   }
+  },
+  {
+   "id": 7600014,
+   "title": "Blood Draw Kit",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Metal Fragments": 100,
+    "Cloth": 10
+   }
+  },
+  {
+   "id": 7600015,
+   "title": "Bolt Action Rifle",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Wood": 50,
+    "Low Quality Metal": 30,
+    "Leather": 20
+   }
+  },
+  {
+   "id": 7600016,
+   "title": "Camp Fire",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Wood": 5
+   }
+  },
+  {
+   "id": 7600017,
+   "title": "Christmas Lights",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 5,
+    "Cloth": 2
+   }
+  },
+  {
+   "id": 7600018,
+   "title": "Cloth Boots",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Cloth": 3
+   }
+  },
+  {
+   "id": 7600019,
+   "title": "Cloth Helmet",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Cloth": 5
+   }
+  },
+  {
+   "id": 7600020,
+   "title": "Cloth Pants",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Cloth": 8
+   }
+  },
+  {
+   "id": 7600021,
+   "title": "Cloth Vest",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Cloth": 10
+   }
+  },
+  {
+   "id": 7600022,
+   "title": "Empty 556 Casing",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 2
+   }
+  },
+  {
+   "id": 7600023,
+   "title": "Empty 9mm Casing",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 1
+   }
+  },
+  {
+   "id": 7600024,
+   "title": "Empty Shotgun Shell",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 3
+   }
+  },
+  {
+   "id": 7600025,
+   "title": "Explosive Charge",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Explosives": 15,
+    "Flare": 1,
+    "Leather": 5
+   }
+  },
+  {
+   "id": 7600026,
+   "title": "Explosives",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Gunpowder": 20,
+    "Low Grade Fuel": 2,
+    "Sulfur": 5,
+    "Metal Fragments": 10
+   }
+  },
+  {
+   "id": 7600027,
+   "title": "F1 Grenade",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Gunpowder": 80,
+    "Metal Fragments": 40
+   }
+  },
+  {
+   "id": 7600028,
+   "title": "Flare",
+   "pool": "learned",
+   "workbench": false,
+   "ingredients": {
+    "Gunpowder": 8,
+    "Metal Fragments": 8
+   }
+  },
+  {
+   "id": 7600029,
+   "title": "Flashlight Mod",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Low Quality Metal": 5
+   }
+  },
+  {
+   "id": 7600030,
+   "title": "Furnace",
+   "pool": "removed",
+   "workbench": false,
+   "ingredients": {
+    "Stones": 15,
+    "Wood": 20,
+    "Low Grade Fuel": 10
+   }
+  },
+  {
+   "id": 7600031,
+   "title": "Gunpowder",
+   "pool": "removed",
+   "workbench": false,
+   "ingredients": {
+    "Charcoal": 2,
+    "Sulfur": 2
+   }
+  },
+  {
+   "id": 7600032,
+   "title": "HandCannon",
+   "pool": "removed",
+   "workbench": false,
+   "ingredients": {
+    "Wood": 20,
+    "Metal Fragments": 10
+   }
+  },
+  {
+   "id": 7600033,
+   "title": "Handmade Lockpick",
+   "pool": "removed",
+   "workbench": true,
+   "ingredients": {
+    "Low Quality Metal": 8,
+    "Cloth": 5
+   }
+  },
+  {
+   "id": 7600034,
+   "title": "Handmade Shell",
+   "pool": "removed",
+   "workbench": false,
+   "ingredients": {
+    "Stones": 1,
+    "Gunpowder": 5
+   }
+  },
+  {
+   "id": 7600035,
+   "title": "Hatchet",
+   "pool": "removed",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 10,
+    "Wood": 20
+   }
+  },
+  {
+   "id": 7600036,
+   "title": "Holo sight",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Low Quality Metal": 5
+   }
+  },
+  {
+   "id": 7600037,
+   "title": "Hunting Bow",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Wood": 35,
+    "Cloth": 5
+   }
+  },
+  {
+   "id": 7600038,
+   "title": "Kevlar Boots",
+   "pool": "learned",
+   "workbench": false,
+   "ingredients": {
+    "Low Quality Metal": 4,
+    "Leather": 3
+   }
+  },
+  {
+   "id": 7600039,
+   "title": "Kevlar Helmet",
+   "pool": "learned",
+   "workbench": false,
+   "ingredients": {
+    "Low Quality Metal": 5,
+    "Leather": 3
+   }
+  },
+  {
+   "id": 7600040,
+   "title": "Kevlar Pants",
+   "pool": "learned",
+   "workbench": false,
+   "ingredients": {
+    "Low Quality Metal": 4,
+    "Leather": 4
+   }
+  },
+  {
+   "id": 7600041,
+   "title": "Kevlar Vest",
+   "pool": "learned",
+   "workbench": false,
+   "ingredients": {
+    "Low Quality Metal": 6,
+    "Leather": 4
+   }
+  },
+  {
+   "id": 7600042,
+   "title": "Large Medkit",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Cloth": 3,
+    "Blood": 3
+   }
+  },
+  {
+   "id": 7600043,
+   "title": "Large Spike Wall",
+   "pool": "removed",
+   "workbench": false,
+   "ingredients": {
+    "Wood": 200
+   }
+  },
+  {
+   "id": 7600044,
+   "title": "Large Wood Storage",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Wood": 60
+   }
+  },
+  {
+   "id": 7600045,
+   "title": "Laser Sight",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Low Quality Metal": 5
+   }
+  },
+  {
+   "id": 7600046,
+   "title": "Leather Boots",
+   "pool": "learned",
+   "workbench": false,
+   "ingredients": {
+    "Leather": 4
+   }
+  },
+  {
+   "id": 7600047,
+   "title": "Leather Helmet",
+   "pool": "learned",
+   "workbench": false,
+   "ingredients": {
+    "Leather": 7
+   }
+  },
+  {
+   "id": 7600048,
+   "title": "Leather Pants",
+   "pool": "learned",
+   "workbench": false,
+   "ingredients": {
+    "Leather": 12
+   }
+  },
+  {
+   "id": 7600049,
+   "title": "Leather Vest",
+   "pool": "learned",
+   "workbench": false,
+   "ingredients": {
+    "Leather": 15
+   }
+  },
+  {
+   "id": 7600050,
+   "title": "Low Grade Fuel",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Animal Fat": 2,
+    "Cloth": 1
+   }
+  },
+  {
+   "id": 7600051,
+   "title": "Low Quality Metal",
+   "pool": "removed",
+   "workbench": true,
+   "ingredients": {
+    "Metal Fragments": 15
+   }
+  },
+  {
+   "id": 7600052,
+   "title": "M4",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Low Quality Metal": 30
+   }
+  },
+  {
+   "id": 7600053,
+   "title": "MP5A4",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Low Quality Metal": 20
+   }
+  },
+  {
+   "id": 7600054,
+   "title": "Metal Ceiling",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Low Quality Metal": 6
+   }
+  },
+  {
+   "id": 7600055,
+   "title": "Metal Door",
+   "pool": "removed",
+   "workbench": true,
+   "ingredients": {
+    "Metal Fragments": 200
+   }
+  },
+  {
+   "id": 7600056,
+   "title": "Metal Doorway",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Low Quality Metal": 4
+   }
+  },
+  {
+   "id": 7600057,
+   "title": "Metal Foundation",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Low Quality Metal": 8
+   }
+  },
+  {
+   "id": 7600058,
+   "title": "Metal Pillar",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Low Quality Metal": 2
+   }
+  },
+  {
+   "id": 7600059,
+   "title": "Metal Ramp",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Low Quality Metal": 5
+   }
+  },
+  {
+   "id": 7600060,
+   "title": "Metal Stairs",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Low Quality Metal": 5
+   }
+  },
+  {
+   "id": 7600061,
+   "title": "Metal Wall",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Low Quality Metal": 4
+   }
+  },
+  {
+   "id": 7600062,
+   "title": "Metal Window",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Low Quality Metal": 4
+   }
+  },
+  {
+   "id": 7600063,
+   "title": "Metal Window Bars",
+   "pool": "removed",
+   "workbench": true,
+   "ingredients": {
+    "Metal Fragments": 100
+   }
+  },
+  {
+   "id": 7600064,
+   "title": "P250",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Low Quality Metal": 12
+   }
+  },
+  {
+   "id": 7600065,
+   "title": "Paper",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Wood": 10
+   }
+  },
+  {
+   "id": 7600066,
+   "title": "Pick Axe",
+   "pool": "learned",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 15,
+    "Wood": 40
+   }
+  },
+  {
+   "id": 7600067,
+   "title": "Pipe Shotgun",
+   "pool": "removed",
+   "workbench": true,
+   "ingredients": {
+    "Wood": 50,
+    "Metal Fragments": 40
+   }
+  },
+  {
+   "id": 7600068,
+   "title": "Primed 556 Casing",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 2,
+    "Gunpowder": 2
+   }
+  },
+  {
+   "id": 7600069,
+   "title": "Primed 9mm Casing",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 1,
+    "Gunpowder": 1
+   }
+  },
+  {
+   "id": 7600070,
+   "title": "Primed Shotgun Shell",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 3,
+    "Gunpowder": 3
+   }
+  },
+  {
+   "id": 7600071,
+   "title": "Rad Suit Boots",
+   "pool": "learned",
+   "workbench": false,
+   "ingredients": {
+    "Cloth": 10,
+    "Metal Fragments": 30
+   }
+  },
+  {
+   "id": 7600072,
+   "title": "Rad Suit Helmet",
+   "pool": "learned",
+   "workbench": false,
+   "ingredients": {
+    "Cloth": 10,
+    "Metal Fragments": 30
+   }
+  },
+  {
+   "id": 7600073,
+   "title": "Rad Suit Pants",
+   "pool": "learned",
+   "workbench": false,
+   "ingredients": {
+    "Cloth": 15,
+    "Metal Fragments": 40
+   }
+  },
+  {
+   "id": 7600074,
+   "title": "Rad Suit Vest",
+   "pool": "learned",
+   "workbench": false,
+   "ingredients": {
+    "Cloth": 15,
+    "Metal Fragments": 50
+   }
+  },
+  {
+   "id": 7600075,
+   "title": "Repair Bench",
+   "pool": "removed",
+   "workbench": false,
+   "ingredients": {
+    "Stones": 12,
+    "Wood": 60,
+    "Metal Fragments": 50,
+    "Low Grade Fuel": 6
+   }
+  },
+  {
+   "id": 7600076,
+   "title": "Research Kit 1",
+   "pool": "excluded",
+   "workbench": true,
+   "ingredients": {
+    "Low Quality Metal": 20,
+    "Leather": 20
+   }
+  },
+  {
+   "id": 7600077,
+   "title": "Revolver",
+   "pool": "removed",
+   "workbench": true,
+   "ingredients": {
+    "Wood": 60,
+    "Cloth": 10,
+    "Metal Fragments": 80
+   }
+  },
+  {
+   "id": 7600078,
+   "title": "Santa Hat",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Cloth": 5
+   }
+  },
+  {
+   "id": 7600079,
+   "title": "Shotgun",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Low Quality Metal": 12
+   }
+  },
+  {
+   "id": 7600080,
+   "title": "Shotgun Shells",
+   "pool": "learned",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 2,
+    "Gunpowder": 5
+   }
+  },
+  {
+   "id": 7600081,
+   "title": "Silencer",
+   "pool": "learned",
+   "workbench": true,
+   "ingredients": {
+    "Low Quality Metal": 8
+   }
+  },
+  {
+   "id": 7600082,
+   "title": "Sleeping Bag",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Cloth": 15
+   }
+  },
+  {
+   "id": 7600083,
+   "title": "Small Medkit",
+   "pool": "learned",
+   "workbench": false,
+   "ingredients": {
+    "Cloth": 2,
+    "Blood": 2
+   }
+  },
+  {
+   "id": 7600084,
+   "title": "Small Stash",
+   "pool": "removed",
+   "workbench": false,
+   "ingredients": {
+    "Leather": 10
+   }
+  },
+  {
+   "id": 7600085,
+   "title": "Spike Wall",
+   "pool": "removed",
+   "workbench": false,
+   "ingredients": {
+    "Wood": 100
+   }
+  },
+  {
+   "id": 7600086,
+   "title": "Stone Hatchet",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Stones": 5,
+    "Wood": 10
+   }
+  },
+  {
+   "id": 7600087,
+   "title": "Torch",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Low Grade Fuel": 1,
+    "Wood": 1,
+    "Cloth": 1
+   }
+  },
+  {
+   "id": 7600088,
+   "title": "Weapon Part 1",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 10
+   }
+  },
+  {
+   "id": 7600089,
+   "title": "Weapon Part 2",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 20
+   }
+  },
+  {
+   "id": 7600090,
+   "title": "Weapon Part 3",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 40
+   }
+  },
+  {
+   "id": 7600091,
+   "title": "Weapon Part 4",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 80
+   }
+  },
+  {
+   "id": 7600092,
+   "title": "Weapon Part 5",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 160
+   }
+  },
+  {
+   "id": 7600093,
+   "title": "Weapon Part 6",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 320
+   }
+  },
+  {
+   "id": 7600094,
+   "title": "Weapon Part 7",
+   "pool": "excluded",
+   "workbench": false,
+   "ingredients": {
+    "Metal Fragments": 640
+   }
+  },
+  {
+   "id": 7600095,
+   "title": "Wood Barricade",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Wood": 30
+   }
+  },
+  {
+   "id": 7600096,
+   "title": "Wood Ceiling",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Wood Planks": 6
+   }
+  },
+  {
+   "id": 7600097,
+   "title": "Wood Doorway",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Wood Planks": 4
+   }
+  },
+  {
+   "id": 7600098,
+   "title": "Wood Foundation",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Wood Planks": 8
+   }
+  },
+  {
+   "id": 7600099,
+   "title": "Wood Gate",
+   "pool": "removed",
+   "workbench": false,
+   "ingredients": {
+    "Wood": 120
+   }
+  },
+  {
+   "id": 7600100,
+   "title": "Wood Gateway",
+   "pool": "removed",
+   "workbench": false,
+   "ingredients": {
+    "Wood": 400
+   }
+  },
+  {
+   "id": 7600101,
+   "title": "Wood Pillar",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Wood Planks": 2
+   }
+  },
+  {
+   "id": 7600102,
+   "title": "Wood Planks",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Wood": 10
+   }
+  },
+  {
+   "id": 7600103,
+   "title": "Wood Ramp",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Wood Planks": 5
+   }
+  },
+  {
+   "id": 7600104,
+   "title": "Wood Shelter",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Wood": 50
+   }
+  },
+  {
+   "id": 7600105,
+   "title": "Wood Stairs",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Wood Planks": 5
+   }
+  },
+  {
+   "id": 7600106,
+   "title": "Wood Storage Box",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Wood": 30
+   }
+  },
+  {
+   "id": 7600107,
+   "title": "Wood Wall",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Wood Planks": 4
+   }
+  },
+  {
+   "id": 7600108,
+   "title": "Wood Window",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Wood Planks": 4
+   }
+  },
+  {
+   "id": 7600109,
+   "title": "Wooden Door",
+   "pool": "start",
+   "workbench": false,
+   "ingredients": {
+    "Wood": 30
+   }
+  },
+  {
+   "id": 7600110,
+   "title": "Workbench",
+   "pool": "removed",
+   "workbench": false,
+   "ingredients": {
+    "Stones": 8,
+    "Wood": 50
+   }
+  }
+ ]
+}

@@ -1,0 +1,856 @@
+{
+ "format": 1,
+ "recipes": {
+  "7600001": "556 Ammo",
+  "7600002": "9mm Ammo",
+  "7600003": "9mm Pistol",
+  "7600013": "Bed",
+  "7600014": "Blood Draw Kit",
+  "7600015": "Bolt Action Rifle",
+  "7600025": "Explosive Charge",
+  "7600026": "Explosives",
+  "7600027": "F1 Grenade",
+  "7600028": "Flare",
+  "7600029": "Flashlight Mod",
+  "7600030": "Furnace",
+  "7600031": "Gunpowder",
+  "7600032": "HandCannon",
+  "7600033": "Handmade Lockpick",
+  "7600034": "Handmade Shell",
+  "7600035": "Hatchet",
+  "7600036": "Holo sight",
+  "7600038": "Kevlar Boots",
+  "7600039": "Kevlar Helmet",
+  "7600040": "Kevlar Pants",
+  "7600041": "Kevlar Vest",
+  "7600042": "Large Medkit",
+  "7600043": "Large Spike Wall",
+  "7600044": "Large Wood Storage",
+  "7600045": "Laser Sight",
+  "7600046": "Leather Boots",
+  "7600047": "Leather Helmet",
+  "7600048": "Leather Pants",
+  "7600049": "Leather Vest",
+  "7600051": "Low Quality Metal",
+  "7600052": "M4",
+  "7600053": "MP5A4",
+  "7600054": "Metal Ceiling",
+  "7600055": "Metal Door",
+  "7600056": "Metal Doorway",
+  "7600057": "Metal Foundation",
+  "7600058": "Metal Pillar",
+  "7600059": "Metal Ramp",
+  "7600060": "Metal Stairs",
+  "7600061": "Metal Wall",
+  "7600062": "Metal Window",
+  "7600063": "Metal Window Bars",
+  "7600064": "P250",
+  "7600066": "Pick Axe",
+  "7600067": "Pipe Shotgun",
+  "7600071": "Rad Suit Boots",
+  "7600072": "Rad Suit Helmet",
+  "7600073": "Rad Suit Pants",
+  "7600074": "Rad Suit Vest",
+  "7600075": "Repair Bench",
+  "7600077": "Revolver",
+  "7600079": "Shotgun",
+  "7600080": "Shotgun Shells",
+  "7600081": "Silencer",
+  "7600083": "Small Medkit",
+  "7600084": "Small Stash",
+  "7600085": "Spike Wall",
+  "7600099": "Wood Gate",
+  "7600100": "Wood Gateway",
+  "7600110": "Workbench"
+ },
+ "locked": [
+  "556 Ammo",
+  "9mm Ammo",
+  "9mm Pistol",
+  "Armor Part 1",
+  "Armor Part 2",
+  "Armor Part 3",
+  "Armor Part 4",
+  "Armor Part 5",
+  "Armor Part 6",
+  "Armor Part 7",
+  "Bed",
+  "Blood Draw Kit",
+  "Bolt Action Rifle",
+  "Christmas Lights",
+  "Empty 556 Casing",
+  "Empty 9mm Casing",
+  "Empty Shotgun Shell",
+  "Explosive Charge",
+  "Explosives",
+  "F1 Grenade",
+  "Flare",
+  "Flashlight Mod",
+  "Furnace",
+  "Gunpowder",
+  "HandCannon",
+  "Handmade Lockpick",
+  "Handmade Shell",
+  "Hatchet",
+  "Holo sight",
+  "Kevlar Boots",
+  "Kevlar Helmet",
+  "Kevlar Pants",
+  "Kevlar Vest",
+  "Large Medkit",
+  "Large Spike Wall",
+  "Large Wood Storage",
+  "Laser Sight",
+  "Leather Boots",
+  "Leather Helmet",
+  "Leather Pants",
+  "Leather Vest",
+  "Low Quality Metal",
+  "M4",
+  "MP5A4",
+  "Metal Ceiling",
+  "Metal Door",
+  "Metal Doorway",
+  "Metal Foundation",
+  "Metal Pillar",
+  "Metal Ramp",
+  "Metal Stairs",
+  "Metal Wall",
+  "Metal Window",
+  "Metal Window Bars",
+  "P250",
+  "Paper",
+  "Pick Axe",
+  "Pipe Shotgun",
+  "Primed 556 Casing",
+  "Primed 9mm Casing",
+  "Primed Shotgun Shell",
+  "Rad Suit Boots",
+  "Rad Suit Helmet",
+  "Rad Suit Pants",
+  "Rad Suit Vest",
+  "Repair Bench",
+  "Research Kit 1",
+  "Revolver",
+  "Santa Hat",
+  "Shotgun",
+  "Shotgun Shells",
+  "Silencer",
+  "Small Medkit",
+  "Small Stash",
+  "Spike Wall",
+  "Weapon Part 1",
+  "Weapon Part 2",
+  "Weapon Part 3",
+  "Weapon Part 4",
+  "Weapon Part 5",
+  "Weapon Part 6",
+  "Weapon Part 7",
+  "Wood Gate",
+  "Wood Gateway",
+  "Workbench"
+ ],
+ "grants": {
+  "7601001": {
+   "name": "Wood Pack",
+   "give": {
+    "Wood": 1000
+   },
+   "dollars": 0
+  },
+  "7601002": {
+   "name": "Stone Pack",
+   "give": {
+    "Stones": 500
+   },
+   "dollars": 0
+  },
+  "7601003": {
+   "name": "Metal Pack",
+   "give": {
+    "Metal Fragments": 250
+   },
+   "dollars": 0
+  },
+  "7601004": {
+   "name": "Sulfur Pack",
+   "give": {
+    "Sulfur": 150
+   },
+   "dollars": 0
+  },
+  "7601005": {
+   "name": "Cloth Pack",
+   "give": {
+    "Cloth": 60
+   },
+   "dollars": 0
+  },
+  "7601006": {
+   "name": "Leather Pack",
+   "give": {
+    "Leather": 40
+   },
+   "dollars": 0
+  },
+  "7601007": {
+   "name": "Food Pack",
+   "give": {
+    "Cooked Chicken Breast": 10
+   },
+   "dollars": 0
+  },
+  "7601008": {
+   "name": "Medical Kit",
+   "give": {
+    "Bandage": 5,
+    "Small Medkit": 2
+   },
+   "dollars": 0
+  },
+  "7601009": {
+   "name": "Arrow Pack",
+   "give": {
+    "Arrow": 40
+   },
+   "dollars": 0
+  },
+  "7601010": {
+   "name": "Bundle of Dollars",
+   "give": {},
+   "dollars": 300
+  }
+ },
+ "gates": [
+  [],
+  [
+   [
+    "Furnace"
+   ],
+   [
+    "Hatchet"
+   ]
+  ],
+  [
+   [
+    "Workbench"
+   ],
+   [
+    "Low Quality Metal"
+   ]
+  ],
+  [
+   [
+    "Gunpowder"
+   ],
+   [
+    "HandCannon+Handmade Shell",
+    "Pipe Shotgun+Handmade Shell",
+    "Revolver+9mm Ammo",
+    "9mm Pistol+9mm Ammo",
+    "P250+9mm Ammo",
+    "MP5A4+9mm Ammo",
+    "Shotgun+Shotgun Shells",
+    "M4+556 Ammo",
+    "Bolt Action Rifle+556 Ammo"
+   ]
+  ]
+ ],
+ "paths": [
+  {
+   "name": "Gathering",
+   "slots": [
+    {
+     "id": 7610001,
+     "segment": 1,
+     "price": 50,
+     "key": "gather:Wood",
+     "amount": 300
+    },
+    {
+     "id": 7610002,
+     "segment": 1,
+     "price": 60,
+     "key": "gather:Leather",
+     "amount": 16
+    },
+    {
+     "id": 7610003,
+     "segment": 1,
+     "price": 65,
+     "key": "gather:Wood",
+     "amount": 900
+    },
+    {
+     "id": 7610004,
+     "segment": 1,
+     "price": 75,
+     "key": "gather:Leather",
+     "amount": 32
+    },
+    {
+     "id": 7610005,
+     "segment": 1,
+     "price": 90,
+     "key": "gather:Metal Ore",
+     "amount": 300
+    },
+    {
+     "id": 7610006,
+     "segment": 2,
+     "price": 105,
+     "key": "gather:Stones",
+     "amount": 720
+    },
+    {
+     "id": 7610007,
+     "segment": 2,
+     "price": 120,
+     "key": "gather:Cloth",
+     "amount": 105
+    },
+    {
+     "id": 7610008,
+     "segment": 2,
+     "price": 140,
+     "key": "gather:Wood",
+     "amount": 2400
+    },
+    {
+     "id": 7610009,
+     "segment": 2,
+     "price": 160,
+     "key": "gather:Cloth",
+     "amount": 135
+    },
+    {
+     "id": 7610010,
+     "segment": 2,
+     "price": 185,
+     "key": "gather:Stones",
+     "amount": 1200
+    },
+    {
+     "id": 7610011,
+     "segment": 3,
+     "price": 215,
+     "key": "gather:Sulfur Ore",
+     "amount": 440
+    },
+    {
+     "id": 7610012,
+     "segment": 3,
+     "price": 250,
+     "key": "gather:Stones",
+     "amount": 1440
+    },
+    {
+     "id": 7610013,
+     "segment": 3,
+     "price": 290,
+     "key": "gather:Wood",
+     "amount": 3900
+    },
+    {
+     "id": 7610014,
+     "segment": 3,
+     "price": 335,
+     "key": "gather:Metal Ore",
+     "amount": 840
+    },
+    {
+     "id": 7610015,
+     "segment": 3,
+     "price": 385,
+     "key": "gather:Stones",
+     "amount": 1800
+    },
+    {
+     "id": 7610016,
+     "segment": 4,
+     "price": 445,
+     "key": "gather:Sulfur Ore",
+     "amount": 640
+    },
+    {
+     "id": 7610017,
+     "segment": 4,
+     "price": 515,
+     "key": "gather:Stones",
+     "amount": 2040
+    },
+    {
+     "id": 7610018,
+     "segment": 4,
+     "price": 600,
+     "key": "gather:Sulfur Ore",
+     "amount": 720
+    },
+    {
+     "id": 7610019,
+     "segment": 4,
+     "price": 690,
+     "key": "gather:Wood",
+     "amount": 5700
+    },
+    {
+     "id": 7610020,
+     "segment": 4,
+     "price": 800,
+     "key": "gather:Sulfur Ore",
+     "amount": 800
+    }
+   ]
+  },
+  {
+   "name": "Combat",
+   "slots": [
+    {
+     "id": 7610101,
+     "segment": 1,
+     "price": 50,
+     "key": "kill:zombie",
+     "amount": 2
+    },
+    {
+     "id": 7610102,
+     "segment": 1,
+     "price": 60,
+     "key": "kill:animal",
+     "amount": 3
+    },
+    {
+     "id": 7610103,
+     "segment": 1,
+     "price": 65,
+     "key": "kill:zombie",
+     "amount": 5
+    },
+    {
+     "id": 7610104,
+     "segment": 1,
+     "price": 75,
+     "key": "kill:animal",
+     "amount": 6
+    },
+    {
+     "id": 7610105,
+     "segment": 1,
+     "price": 90,
+     "key": "kill:zombie",
+     "amount": 8
+    },
+    {
+     "id": 7610106,
+     "segment": 2,
+     "price": 105,
+     "key": "kill:mutant",
+     "amount": 5
+    },
+    {
+     "id": 7610107,
+     "segment": 2,
+     "price": 120,
+     "key": "kill:zombie",
+     "amount": 11
+    },
+    {
+     "id": 7610108,
+     "segment": 2,
+     "price": 140,
+     "key": "kill:animal",
+     "amount": 12
+    },
+    {
+     "id": 7610109,
+     "segment": 2,
+     "price": 160,
+     "key": "kill:zombie",
+     "amount": 14
+    },
+    {
+     "id": 7610110,
+     "segment": 2,
+     "price": 185,
+     "key": "kill:mutant",
+     "amount": 8
+    },
+    {
+     "id": 7610111,
+     "segment": 3,
+     "price": 215,
+     "key": "kill:animal",
+     "amount": 17
+    },
+    {
+     "id": 7610112,
+     "segment": 3,
+     "price": 250,
+     "key": "kill:mutant",
+     "amount": 9
+    },
+    {
+     "id": 7610113,
+     "segment": 3,
+     "price": 290,
+     "key": "kill:zombie",
+     "amount": 20
+    },
+    {
+     "id": 7610114,
+     "segment": 3,
+     "price": 335,
+     "key": "kill:mutant",
+     "amount": 11
+    },
+    {
+     "id": 7610115,
+     "segment": 3,
+     "price": 385,
+     "key": "kill:zombie",
+     "amount": 23
+    },
+    {
+     "id": 7610116,
+     "segment": 4,
+     "price": 445,
+     "key": "kill:mutant",
+     "amount": 12
+    },
+    {
+     "id": 7610117,
+     "segment": 4,
+     "price": 515,
+     "key": "kill:animal",
+     "amount": 26
+    },
+    {
+     "id": 7610118,
+     "segment": 4,
+     "price": 600,
+     "key": "kill:zombie",
+     "amount": 27
+    },
+    {
+     "id": 7610119,
+     "segment": 4,
+     "price": 690,
+     "key": "kill:animal",
+     "amount": 29
+    },
+    {
+     "id": 7610120,
+     "segment": 4,
+     "price": 800,
+     "key": "kill:zombie",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "name": "Building",
+   "slots": [
+    {
+     "id": 7610201,
+     "segment": 1,
+     "price": 50,
+     "key": "build:Wood Pillar",
+     "amount": 2
+    },
+    {
+     "id": 7610202,
+     "segment": 1,
+     "price": 60,
+     "key": "build:Wood Storage Box",
+     "amount": 1
+    },
+    {
+     "id": 7610203,
+     "segment": 1,
+     "price": 65,
+     "key": "build:Wood Pillar",
+     "amount": 6
+    },
+    {
+     "id": 7610204,
+     "segment": 1,
+     "price": 75,
+     "key": "build:Wood Foundation",
+     "amount": 4
+    },
+    {
+     "id": 7610205,
+     "segment": 1,
+     "price": 90,
+     "key": "build:Wood Wall",
+     "amount": 15
+    },
+    {
+     "id": 7610206,
+     "segment": 2,
+     "price": 105,
+     "key": "build:Wood Pillar",
+     "amount": 12
+    },
+    {
+     "id": 7610207,
+     "segment": 2,
+     "price": 120,
+     "key": "build:Wood Wall",
+     "amount": 21
+    },
+    {
+     "id": 7610208,
+     "segment": 2,
+     "price": 140,
+     "key": "build:Wood Pillar",
+     "amount": 16
+    },
+    {
+     "id": 7610209,
+     "segment": 2,
+     "price": 160,
+     "key": "build:Wood Foundation",
+     "amount": 9
+    },
+    {
+     "id": 7610210,
+     "segment": 2,
+     "price": 185,
+     "key": "build:Wood Pillar",
+     "amount": 20
+    },
+    {
+     "id": 7610211,
+     "segment": 3,
+     "price": 215,
+     "key": "build:Wood Foundation",
+     "amount": 11
+    },
+    {
+     "id": 7610212,
+     "segment": 3,
+     "price": 250,
+     "key": "build:Wood Pillar",
+     "amount": 24
+    },
+    {
+     "id": 7610213,
+     "segment": 3,
+     "price": 290,
+     "key": "build:Wood Wall",
+     "amount": 39
+    },
+    {
+     "id": 7610214,
+     "segment": 3,
+     "price": 335,
+     "key": "build:Wood Foundation",
+     "amount": 14
+    },
+    {
+     "id": 7610215,
+     "segment": 3,
+     "price": 385,
+     "key": "build:Wood Storage Box",
+     "amount": 6
+    },
+    {
+     "id": 7610216,
+     "segment": 4,
+     "price": 445,
+     "key": "build:Wood Foundation",
+     "amount": 16
+    },
+    {
+     "id": 7610217,
+     "segment": 4,
+     "price": 515,
+     "key": "build:Wood Storage Box",
+     "amount": 7
+    },
+    {
+     "id": 7610218,
+     "segment": 4,
+     "price": 600,
+     "key": "build:Wood Wall",
+     "amount": 54
+    },
+    {
+     "id": 7610219,
+     "segment": 4,
+     "price": 690,
+     "key": "build:Wood Pillar",
+     "amount": 38
+    },
+    {
+     "id": 7610220,
+     "segment": 4,
+     "price": 800,
+     "key": "build:Wood Storage Box",
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "name": "Exploration",
+   "slots": [
+    {
+     "id": 7610301,
+     "segment": 1,
+     "price": 50,
+     "key": "open:crate",
+     "amount": 3
+    },
+    {
+     "id": 7610302,
+     "segment": 1,
+     "price": 60,
+     "key": "visit:radtown",
+     "amount": 1
+    },
+    {
+     "id": 7610303,
+     "segment": 1,
+     "price": 65,
+     "key": "open:crate",
+     "amount": 9
+    },
+    {
+     "id": 7610304,
+     "segment": 1,
+     "price": 75,
+     "key": "visit:radtown",
+     "amount": 1
+    },
+    {
+     "id": 7610305,
+     "segment": 1,
+     "price": 90,
+     "key": "open:crate",
+     "amount": 15
+    },
+    {
+     "id": 7610306,
+     "segment": 2,
+     "price": 105,
+     "key": "open:airdrop",
+     "amount": 2
+    },
+    {
+     "id": 7610307,
+     "segment": 2,
+     "price": 120,
+     "key": "open:crate",
+     "amount": 21
+    },
+    {
+     "id": 7610308,
+     "segment": 2,
+     "price": 140,
+     "key": "visit:radtown",
+     "amount": 2
+    },
+    {
+     "id": 7610309,
+     "segment": 2,
+     "price": 160,
+     "key": "open:crate",
+     "amount": 27
+    },
+    {
+     "id": 7610310,
+     "segment": 2,
+     "price": 185,
+     "key": "visit:radtown",
+     "amount": 3
+    },
+    {
+     "id": 7610311,
+     "segment": 3,
+     "price": 215,
+     "key": "open:airdrop",
+     "amount": 3
+    },
+    {
+     "id": 7610312,
+     "segment": 3,
+     "price": 250,
+     "key": "open:crate",
+     "amount": 36
+    },
+    {
+     "id": 7610313,
+     "segment": 3,
+     "price": 290,
+     "key": "visit:radtown",
+     "amount": 4
+    },
+    {
+     "id": 7610314,
+     "segment": 3,
+     "price": 335,
+     "key": "open:crate",
+     "amount": 42
+    },
+    {
+     "id": 7610315,
+     "segment": 3,
+     "price": 385,
+     "key": "open:airdrop",
+     "amount": 4
+    },
+    {
+     "id": 7610316,
+     "segment": 4,
+     "price": 445,
+     "key": "open:crate",
+     "amount": 48
+    },
+    {
+     "id": 7610317,
+     "segment": 4,
+     "price": 515,
+     "key": "open:airdrop",
+     "amount": 5
+    },
+    {
+     "id": 7610318,
+     "segment": 4,
+     "price": 600,
+     "key": "open:crate",
+     "amount": 54
+    },
+    {
+     "id": 7610319,
+     "segment": 4,
+     "price": 690,
+     "key": "open:airdrop",
+     "amount": 5
+    },
+    {
+     "id": 7610320,
+     "segment": 4,
+     "price": 800,
+     "key": "visit:radtown",
+     "amount": 5
+    }
+   ]
+  }
+ ],
+ "income": {
+  "gather_per_100": 20,
+  "animal": 30,
+  "zombie": 40,
+  "mutant": 60,
+  "bot": 100,
+  "payday": 150,
+  "payday_minutes": 10,
+  "locked_loot": 40
+ },
+ "goals": [
+  "vault"
+ ],
+ "goal_mode": "any",
+ "vault_charges": 2
+}
