@@ -46,8 +46,8 @@ an evening of 3 to 5 hours.
 
 4. Invite your friends. They can come late: they learn every recipe the world already has.
 
-The world remembers its room, so next time you only start the save. If the room goes down, keep playing. What you buy is sent
-when it comes back.
+The world remembers its room. Next time, open the room's page on archipelago.gg to wake it, then start the save. If the room
+goes down, keep playing. What you buy is sent when it comes back.
 
 ## The shop: `/ap`
 
@@ -94,12 +94,14 @@ address with the same name. It lists the checks you can buy now, and follows the
 
 ## When something is wrong
 
+- **The room does not answer.** A room on archipelago.gg falls asleep after a while without a check: open its page to wake it.
+  If the page shows another port, type `/ap archipelago.gg:<new port> <slot>`. Nothing is lost.
 - **The address is refused on your own computer.** s&box only reaches a server on this computer on the ports 80, 443, 8080 and
   8443. Set `port: 8080` under `server_options` in the `host.yaml` of Archipelago, then connect to `localhost:8080`. A room on
   archipelago.gg has no such limit.
 - **"This world already plays another seed."** One world plays one seed. Pick another save, or erase this one.
 - **"Start a new world for this seed."** Same answer, or **Use this world anyway** in the window: what is built
-  stays, the recipes learned are lost.
+  or stored stays, the recipes learned are lost.
 - **The room has a password.** Type it in the window, not in the chat.
 - **You wiped the island.** The window offers to go on with the same seed in the new world.
 - **Vanilla preset.** It has no zombies and hardly any airdrop, so the plugin refuses it. Pick Legacy+.

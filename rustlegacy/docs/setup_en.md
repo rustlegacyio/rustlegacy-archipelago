@@ -24,7 +24,7 @@
 `/ap` opens the shop. What happens in the room shows in the chat of the game. The whole guide is on
 [github.com/rustlegacyio/rustlegacy-archipelago](https://github.com/rustlegacyio/rustlegacy-archipelago).
 
-The world remembers the room: next time, the plugin connects by itself. If the connection drops, keep playing. What you bought
+The world remembers the room: next time, open the room's page to wake it, and the plugin connects by itself. If the connection drops, keep playing. What you bought
 is sent when it comes back.
 
 ## A server on your own computer
