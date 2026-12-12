@@ -3,6 +3,16 @@ from dataclasses import dataclass
 from Options import PerGameCommonOptions, Range
 
 
+class ExpectedPlayers(Range):
+    """How many people will play this world together. Prices and the amounts asked for follow it: two players is the
+    reference, one player pays half."""
+
+    display_name = "Expected Players"
+    range_start = 1
+    range_end = 10
+    default = 2
+
+
 class SlotsPerPath(Range):
     """How many slots each of the four shop paths has. Four times as many checks: 80 by default."""
 
@@ -19,16 +29,6 @@ class MaxPrice(Range):
     range_start = 200
     range_end = 5000
     default = 800
-
-
-class ExpectedPlayers(Range):
-    """How many people will play this world together. Prices and the amounts asked for follow it: two players is the
-    reference, one player pays half."""
-
-    display_name = "Expected Players"
-    range_start = 1
-    range_end = 10
-    default = 2
 
 
 class PackSize(Range):
@@ -51,8 +51,8 @@ class VaultCharges(Range):
 
 @dataclass
 class RustLegacyOptions(PerGameCommonOptions):
+    expected_players: ExpectedPlayers
     slots_per_path: SlotsPerPath
     max_price: MaxPrice
-    expected_players: ExpectedPlayers
     pack_size: PackSize
     vault_charges: VaultCharges
