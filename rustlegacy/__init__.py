@@ -32,9 +32,22 @@ class RustLegacyWorld(World):
     options: RustLegacyOptions
     item_name_to_id = items.ITEM_NAME_TO_ID
     location_name_to_id = shop.LOCATION_NAME_TO_ID
+    item_name_groups = {"Recipes": set(items.POOL), "Packs": set(items.PACKS), "Vault": set(shop.VAULT)}
+    location_name_groups = {path: {name for name in shop.LOCATION_NAME_TO_ID if name.startswith(f"{path} ")}
+                            for path in shop.PATHS}
     origin_region_name = "Segment 1"
+    ut_can_gen_without_yaml = True
+
+    @staticmethod
+    def interpret_slot_data(slot_data: dict[str, Any]) -> dict[str, Any]:
+        """Universal Tracker generates the world again with what this returns."""
+        return slot_data
 
     def generate_early(self) -> None:
+        tracked = getattr(self.multiworld, "re_gen_passthrough", {}).get(self.game)
+        if tracked:
+            self.paths = tracked["paths"]
+            return
         self.paths = shop.make_paths(self.random, self.options.slots_per_path.value, self.options.max_price.value,
                                      self.options.expected_players.value)
 

@@ -4,7 +4,7 @@
 
 - [s&box](https://sbox.game) and Rust Legacy, which s&box downloads by itself. Only the person hosting the world connects to
   Archipelago: the others join the lobby as usual.
-- [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest) 0.6.8 or later and the Rust Legacy apworld, for
+- [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest) 0.6.7 or later and the Rust Legacy apworld, for
   the person who generates the multiworld.
 
 ## Generating

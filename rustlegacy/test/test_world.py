@@ -1,7 +1,8 @@
 import json
 from pathlib import Path
+from unittest.mock import patch
 
-from BaseClasses import ItemClassification
+from BaseClasses import ItemClassification, MultiWorld
 from test.bases import WorldTestBase
 
 from ..items import RECIPES
@@ -161,3 +162,31 @@ class TestPure(RustLegacyTestBase):
         """Otherwise a path could not avoid the same condition twice in a row."""
         for path in PATHS:
             self.assertGreaterEqual(len(conditions(path, 1)), 2, path)
+
+
+class TestUniversalTracker(WorldTestBase):
+    """The tracker generates the world again from slot_data alone, without the YAML."""
+    game = "Rust Legacy"
+    auto_construct = False
+
+    def test_same_logic_as_the_seed(self):
+        self.options = {"slots_per_path": 27}
+        self.world_setup()
+        seed = self.world.fill_slot_data()
+        self.options = {}
+        with patch.object(MultiWorld, "re_gen_passthrough", {self.game: self.world.interpret_slot_data(seed)}, create=True):
+            self.world_setup()
+        self.assertTrue(self.world.ut_can_gen_without_yaml)
+        self.assertEqual(self.world.fill_slot_data()["paths"], seed["paths"])
+        for path in seed["paths"]:
+            for slot in path["slots"]:
+                location = self.multiworld.get_location(self.world.location_id_to_name[slot["id"]], 1)
+                self.assertEqual(location.parent_region.name, f"Segment {slot['segment']}")
+
+
+class TestGroups(RustLegacyTestBase):
+    def test_hint_groups(self):
+        self.assertIn("M4", self.world.item_name_groups["Recipes"])
+        self.assertIn("Wood Pack", self.world.item_name_groups["Packs"])
+        self.assertIn("Combat 3", self.world.location_name_groups["Combat"])
+        self.assertEqual(len(self.world.item_name_groups["Vault"]), 6)
