@@ -32,8 +32,8 @@ them.
 
 ## What is the goal?
 
-A sealed vault stands on the map. Only Explosive Charges damage it. Blow it open, with two charges by default, and your world
-has reached its goal.
+A sealed vault stands on the map. It lights up once you have received the six recipes an Explosive Charge takes, and only those
+charges damage it. Blow it open, with 20 charges by default, and your world has reached its goal.
 
 ## How do I earn dollars?
 

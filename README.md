@@ -11,7 +11,7 @@
 
 You wake up on the island with 25 recipes, from the bow to the wooden base. The 61 others are hidden in the other games.
 Gather, hunt and fight to earn dollars, and spend them in a shop of four paths: each check you buy sends an item to
-someone. Find the recipes of the Explosive Charge, follow the beam in the sky, and blow the vault open.
+someone. Find the recipes of the Explosive Charge: a beam lights the sky over the vault. Blow it open.
 
 > [!NOTE]
 > Nothing to install in the game: the Archipelago plugin comes with it. Only the host is connected to the room. Their friends
@@ -76,9 +76,15 @@ crates. The dollars and the progress belong to everyone on the island.
 
 ## <img src=".github/assets/logo.png" alt="" height="28"> The vault
 
-Your goal stands in the open under a beam of light, and the Archipelago logo marks it on your map (G). Only Explosive Charges open
-it, 2 by default: place them on it and step back. Its six orbs go dark as they blow. Nobody can build within 15 m, so nobody walls
-it in, but nobody guards it either.
+<p align="center"><img src=".github/assets/vault.jpg" alt="The multiworld vault at dusk, its orbs lit and its beam in the sky" width="830"></p>
+
+Your goal stands in the open, and the Archipelago logo marks it on your map (G). It stays sealed until the multiworld has sent you
+the six recipes of the Explosive Charge: Workbench, Furnace, Gunpowder, Flare, Explosives and the charge itself. Then the chat says
+so, its orbs light up and a beam rises over it.
+
+It takes 20 Explosive Charges by default, 1 to 50 in your YAML. One charge is about 700 sulfur, so start a stock early. Place them on
+the vault and step back: its six orbs go dark as they blow. Nobody can build within 15 m, so nobody walls it in, but nobody guards it
+either.
 
 ## In the chat
 

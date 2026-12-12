@@ -11,5 +11,5 @@ Rust Legacy:
   max_price: 800
   # Size of the packs of resources and of the bundles of dollars, in percent. 25 to 400
   pack_size: 100
-  # Explosive Charges it takes to open the vault, which ends your game. 1 to 10
-  vault_charges: 2
+  # Explosive Charges it takes to open the vault, which ends your game. One is about 700 sulfur. 1 to 50
+  vault_charges: 20

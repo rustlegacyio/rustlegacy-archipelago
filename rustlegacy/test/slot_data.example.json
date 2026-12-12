@@ -852,5 +852,13 @@
   "vault"
  ],
  "goal_mode": "any",
- "vault_charges": 2
+ "vault_charges": 20,
+ "vault_needs": [
+  "Workbench",
+  "Furnace",
+  "Gunpowder",
+  "Flare",
+  "Explosives",
+  "Explosive Charge"
+ ]
 }

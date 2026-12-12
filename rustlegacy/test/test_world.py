@@ -147,12 +147,13 @@ class TestShort(TestConditions):
 
 
 class TestLong(TestConditions):
-    options = {"slots_per_path": 30, "expected_players": 10, "pack_size": 400, "vault_charges": 10}
+    options = {"slots_per_path": 30, "expected_players": 10, "pack_size": 400, "vault_charges": 50}
 
     def test_options_reach_the_game(self):
         data = self.slot_data()
         self.assertEqual([len(p["slots"]) for p in data["paths"]], [30] * 4)
-        self.assertEqual(data["vault_charges"], 10)
+        self.assertEqual(data["vault_charges"], 50)
+        self.assertEqual(data["vault_needs"], VAULT)
         self.assertEqual(next(g for g in data["grants"].values() if g["name"] == "Wood Pack")["give"], {"Wood": 4000})
 
 

@@ -41,12 +41,12 @@ class PackSize(Range):
 
 
 class VaultCharges(Range):
-    """How many Explosive Charges it takes to blow the sealed vault open, which wins the game."""
+    """How many Explosive Charges it takes to blow the sealed vault open, which wins the game. One charge is about 700 sulfur."""
 
     display_name = "Vault Charges"
     range_start = 1
-    range_end = 10
-    default = 2
+    range_end = 50
+    default = 20
 
 
 @dataclass

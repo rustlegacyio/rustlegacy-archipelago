@@ -97,4 +97,5 @@ class RustLegacyWorld(World):
             "goals": ["vault"],
             "goal_mode": "any",
             "vault_charges": self.options.vault_charges.value,
+            "vault_needs": shop.VAULT,
         }
