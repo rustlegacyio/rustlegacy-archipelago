@@ -190,3 +190,11 @@ class TestGroups(RustLegacyTestBase):
         self.assertIn("Wood Pack", self.world.item_name_groups["Packs"])
         self.assertIn("Combat 3", self.world.location_name_groups["Combat"])
         self.assertEqual(len(self.world.item_name_groups["Vault"]), 6)
+
+
+class TestStartWith(RustLegacyTestBase):
+    """The page that writes the YAML lets people start with some recipes."""
+    options = {"start_inventory_from_pool": {"Furnace": 1, "Hatchet": 1}}
+
+    def test_it_is_an_option(self) -> None:
+        self.assertEqual(dict(self.world.options.start_inventory_from_pool.value), {"Furnace": 1, "Hatchet": 1})

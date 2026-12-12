@@ -1,6 +1,6 @@
 from dataclasses import dataclass
 
-from Options import PerGameCommonOptions, Range
+from Options import PerGameCommonOptions, Range, StartInventoryPool
 
 
 class ExpectedPlayers(Range):
@@ -56,3 +56,4 @@ class RustLegacyOptions(PerGameCommonOptions):
     max_price: MaxPrice
     pack_size: PackSize
     vault_charges: VaultCharges
+    start_inventory_from_pool: StartInventoryPool
