@@ -21,7 +21,7 @@ someone. Find the recipes of the Explosive Charge: a beam lights the sky over th
 
 | | Who |
 | --- | --- |
-| [s&box](https://sbox.game) with Rust Legacy 2.16 or later | Everyone who plays on the island |
+| [s&box](https://sbox.game) with Rust Legacy 3.0.0 or later | Everyone who plays on the island |
 | [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest) 0.6.7 or later | Who generates the multiworld |
 | [`rustlegacy.apworld`](../../releases/latest) from this page | Who generates the multiworld |
 
