@@ -1,13 +1,21 @@
-# Rust Legacy for Archipelago
+<h1 align="center"><img src=".github/assets/title.jpg" alt="Rust Legacy for Archipelago" width="830"></h1>
 
-![The shop of the four paths, in game](.github/assets/shop.jpg)
+<p align="center">
+  <a href="../../releases/latest/download/rustlegacy.apworld"><img src=".github/assets/button-apworld.png" alt="Download the apworld" height="60"></a>
+  <a href="https://rustlegacy.io/archipelago"><img src=".github/assets/button-yaml.png" alt="Build your YAML" height="60"></a>
+  <a href="https://sbox.game/redfive/rustlegacy"><img src=".github/assets/button-play.png" alt="Play Rust Legacy" height="60"></a>
+</p>
 
 [Rust Legacy](https://rustlegacy.io), the 2013 survival game on [s&box](https://sbox.game), as one game of an
 [Archipelago](https://archipelago.gg) multiworld. Play it alone or with friends in the same lobby: **one world is one slot**.
 
 You wake up on the island with 25 recipes, from the bow to the wooden base. The 61 others are hidden in the other games.
 Gather, hunt and fight to earn dollars, and spend them in a shop of four paths: each check you buy sends an item to
-someone. Find the recipes of the Explosive Charge, then blow up the vault on your map.
+someone. Find the recipes of the Explosive Charge, follow the beam in the sky, and blow the vault open.
+
+> [!NOTE]
+> Nothing to install in the game: the Archipelago plugin comes with it. Only the host is connected to the room. Their friends
+> join the lobby as usual.
 
 ## What you need
 
@@ -17,22 +25,19 @@ someone. Find the recipes of the Explosive Charge, then blow up the vault on you
 | [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest) 0.6.7 or later | Who generates the multiworld |
 | [`rustlegacy.apworld`](../../releases/latest) from this page | Who generates the multiworld |
 
-Nothing to install in the game: the Archipelago plugin comes with it. Only the host is connected to the room. Their friends
-join the lobby as usual.
-
 ## 1. Make the multiworld
 
 1. Double-click `rustlegacy.apworld`. Archipelago installs it.
-2. Get your YAML file, whichever way you like:
-   - download [Rust Legacy.yaml](Rust%20Legacy.yaml) and change the name in it;
-   - or open the **Options Creator** in the Archipelago Launcher, type a name, pick Rust Legacy, set the options and
-     **Export Options**.
+2. Make your YAML file on **[rustlegacy.io/archipelago](https://rustlegacy.io/archipelago)**: name your island, set the shop and
+   the vault, pick the recipes you want from the start, download. By hand, change the name in
+   [Rust Legacy.yaml](Rust%20Legacy.yaml); the **Options Creator** of the Archipelago Launcher works too.
 3. Put the YAML files of all the players in the `Players` folder of Archipelago, and click **Generate** in the Launcher.
 4. Upload the zip of the `output` folder on [archipelago.gg/uploads](https://archipelago.gg/uploads), then **Create New Room**.
    The page of the room shows its address, such as `archipelago.gg:12345`.
 
-Set `expected_players` to the number of people on the island: prices and amounts follow it. With the default options, count on
-an evening of 3 to 5 hours.
+> [!TIP]
+> Set the number of survivors to the people really on the island: prices and amounts follow it. With the default options, count
+> on an evening of 3 to 5 hours.
 
 ## 2. Play
 
@@ -46,10 +51,13 @@ an evening of 3 to 5 hours.
 
 4. Invite your friends. They can come late: they learn every recipe the world already has.
 
-The world remembers its room. Next time, open the room's page on archipelago.gg to wake it, then start the save. If the room
-goes down, keep playing. What you buy is sent when it comes back.
+> [!IMPORTANT]
+> The world remembers its room. Next time, open the room's page on archipelago.gg to wake it, then start the save. If the room
+> goes down, keep playing. What you buy is sent when it comes back.
 
 ## The shop: `/ap`
+
+<p align="center"><img src=".github/assets/shop.jpg" alt="The shop of the four paths, in game" width="830"></p>
 
 Four paths, bought in order. A check asks for dollars and for something done, such as 300 wood, 2 zombies, 9 walls or 3
 crates. The dollars and the progress belong to everyone on the island.
@@ -65,7 +73,12 @@ crates. The dollars and the progress belong to everyone on the island.
 - **Recipes** that arrive are learned by everyone at once. Blueprints and research teach nothing.
 - **Packs** of resources wait in the **Deliveries** tab until someone takes them.
 - **Weapons, tools and armor** you have not received yet are taken out of the loot. Each one pays a few dollars instead.
-- **The vault** is the red container marked on your map (G). Only Explosive Charges open it, 2 by default. That is your goal.
+
+## <img src=".github/assets/logo.png" alt="" height="28"> The vault
+
+Your goal stands in the open under a beam of light, and the Archipelago logo marks it on your map (G). Only Explosive Charges open
+it, 2 by default: place them on it and step back. Its six orbs go dark as they blow. Nobody can build within 15 m, so nobody walls
+it in, but nobody guards it either.
 
 ## In the chat
 
@@ -109,3 +122,9 @@ address with the same name. It lists the checks you can buy now, and follows the
 On a dedicated server it works the same, with the [plugin](https://rustlegacy.io/plugins) and an admin who connects.
 
 Questions and bugs: the [Issues](../../issues) of this page, or the [Discord](https://discord.gg/4ASt3cURrD) of Rust Legacy.
+
+## Credits
+
+The Archipelago logo is by Krista Corkos and Christopher Wilson,
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Rust Legacy is a fan-made project, affiliated with neither
+Archipelago nor Facepunch Studios.

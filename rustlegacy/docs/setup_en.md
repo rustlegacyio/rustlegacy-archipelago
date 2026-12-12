@@ -10,8 +10,9 @@
 ## Generating
 
 1. Double-click `rustlegacy.apworld` to install it.
-2. In the Archipelago Launcher, use **Options Creator** or **Generate Template Options** to make a YAML file for Rust Legacy.
-3. Set `expected_players` to the number of people who will play this world together: prices and amounts follow it.
+2. Make a YAML file on [rustlegacy.io/archipelago](https://rustlegacy.io/archipelago), or with **Options Creator** in the
+   Archipelago Launcher.
+3. Set the number of survivors (`expected_players`) to the people who will play this world together: prices and amounts follow it.
 4. Put the YAML files of everyone in the `Players` folder and use **Generate**. Upload the result on
    [archipelago.gg](https://archipelago.gg/uploads) and create a room.
 
