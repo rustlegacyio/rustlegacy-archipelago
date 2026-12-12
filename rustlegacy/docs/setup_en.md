@@ -17,10 +17,12 @@
 
 ## Joining
 
-1. Create a lobby with a **new world** and the Legacy+ rules, and turn the **Archipelago** plugin on.
-2. Type `/ap` in the chat, and open the **Connection** tab.
-3. Enter the address of the room (for example `archipelago.gg:12345`), the slot name from your YAML file, and the password if
-   the room has one.
+1. Create a lobby with **host game**, an empty save and the Legacy+ preset. Turn **Archipelago** on in the **Plugins** tab.
+2. A window asks for the room: its address (for example `archipelago.gg:12345`), the slot name from your YAML file, and the
+   password if the room has one. In the chat, `/ap archipelago.gg:12345 Island` does the same.
+
+`/ap` opens the shop. What happens in the room shows in the chat of the game. The whole guide is on
+[github.com/rustlegacyio/rustlegacy-archipelago](https://github.com/rustlegacyio/rustlegacy-archipelago).
 
 The world remembers the room: next time, the plugin connects by itself. If the connection drops, keep playing. What you bought
 is sent when it comes back.

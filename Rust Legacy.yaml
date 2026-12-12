@@ -1,0 +1,15 @@
+# One file is one world, however many friends play in it. Change the name, then the number of players.
+name: Island
+game: Rust Legacy
+description: Rust Legacy
+Rust Legacy:
+  # How many people play in this world. Prices and amounts follow it. 1 to 10
+  expected_players: 2
+  # Checks on each of the four paths. 16 to 30: four times as many in all
+  slots_per_path: 20
+  # Price of the last check of each path, for two players. The first one costs 50. 200 to 5000
+  max_price: 800
+  # Size of the packs of resources and of the bundles of dollars, in percent. 25 to 400
+  pack_size: 100
+  # Explosive Charges it takes to open the vault, which ends your game. 1 to 10
+  vault_charges: 2
