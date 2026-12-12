@@ -60,6 +60,8 @@ def conditions(path: str, quarter: int) -> list[str]:
 def amount(path: str, key: str, number: int, players: int) -> int:
     if key == "visit:radtown":  # the whole lobby visits it once: more players change nothing
         return min(RADTOWNS, ceil(PATHS[path][key][0] * number))
+    if key == "open:airdrop":  # one falls every 15 minutes, for everyone
+        return ceil(PATHS[path][key][0] * number)
     return max(1, ceil(PATHS[path][key][0] * number * players / 2))
 
 

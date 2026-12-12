@@ -137,6 +137,8 @@ class TestConditions(RustLegacyTestBase):
                     self.assertGreaterEqual(slot["segment"], 2)
                 if key == "visit:radtown":
                     self.assertLessEqual(amount, 5)
+                if key == "open:airdrop":  # one falls every 15 minutes, whoever is there
+                    self.assertLessEqual(amount, 8)
                 last, highest[key] = key, amount
 
 
